@@ -51,26 +51,53 @@
 <body>
   <div class="container">
     <h1>Privacy Policy</h1>
-    <p class="subtitle">Last updated: May 2026</p>
+    <p class="subtitle">Last updated: October 2026</p>
 
     <div class="card">
       <h2>Overview</h2>
-      <p>Lunar ("the App") is developed by Ordinary Code ("we", "us"). We do not collect, store, or transmit any personal data. This policy explains how the app works and what third-party services are used.</p>
+      <p>Lunar ("the App") is developed by Ordinary Code ("we", "us"). We don't ask for your name, email or any account. This policy explains what the app stores, what it sends to our servers and why, and which third-party services are used.</p>
     </div>
 
     <div class="highlight">
       🔒 Everything you enter into Lunar stays on your device. We never see it.
     </div>
 
-    <h2>Your Data Stays on Your Device</h2>
-    <p>Everything you enter into Lunar — your portfolio holdings, purchase prices, and dates — is stored exclusively on your device using local storage. It is never sent to us or any server we operate. We have no access to it and no ability to recover it if you uninstall the app.</p>
+    <h2>Stored on Your Device</h2>
+    <p>Your portfolio — holdings, purchase prices, dates and notes — is stored on your device. Your full purchase history is never uploaded. We can't recover it if you uninstall the app.</p>
+
+    <h2>Sent to Our Servers</h2>
+    <p>The app creates a random install ID (not linked to your identity) and sends:</p>
+    <ul>
+      <li><strong>Notifications:</strong> your device's push token, time-zone offset, display currency, notification settings, and the coin symbols on your watchlist and in your portfolio — so we can send the daily signal at 8am your time and alert you to big moves on your coins.</li>
+      <li><strong>Price alerts:</strong> the coin and target price you set.</li>
+      <li><strong>Ask Lunar AI:</strong> your questions and the conversation, and — only if you turn on "Include my portfolio" — each holding's coin, value and return.</li>
+      <li><strong>AI Portfolio Review:</strong> each holding's coin, value, weight and return.</li>
+      <li>Usage counts so we can apply daily limits on AI features. To stop abuse of those limits, the network (IP) address a request comes from is also counted.</li>
+    </ul>
+    <p>Questions and reviews are processed to produce an answer and are not used to build a profile of you. We do not keep a record of your chat conversations.</p>
+
+    <h2>How Long We Keep It</h2>
+    <ul>
+      <li>Daily AI usage counts, including network addresses: deleted automatically after 3 days.</li>
+      <li>Portfolio reviews: kept for up to 8 days so a review can be reopened without running it again.</li>
+      <li>Price alerts: until they fire or you delete them.</li>
+      <li>Notification settings and push token: until you uninstall the app, after which they are removed when the token stops working.</li>
+    </ul>
+
+    <h2>Your Choices and Deletion</h2>
+    <p>You can turn off the daily signal and big-move notifications in Settings, delete price alerts at any time, and leave "Include my portfolio" off in Ask Lunar AI. To ask us to delete the data held on our servers for your install, email us at the address below and we will remove it within 30 days.</p>
+
+    <h2>Purchases</h2>
+    <p>Lunar Premium and Lunar Pro are sold through Google Play. Google handles payment; we never receive your card or payment details.</p>
+
+    <h2>Analytics</h2>
+    <p>We use Google Analytics for Firebase to understand which features are used (for example, screens viewed and buttons tapped). It collects app-usage events and device information tied to an app-instance ID. We don't send your portfolio values or chat content to analytics.</p>
 
     <h2>What We Do Not Collect</h2>
     <ul>
-      <li>We do not collect your name, email, or any personal identifier.</li>
-      <li>We do not collect your portfolio or financial data.</li>
-      <li>We do not operate any accounts or require any sign-up.</li>
-      <li>We do not track you across apps or websites.</li>
+      <li>We do not collect your name, email, or contact details.</li>
+      <li>We do not operate accounts or require sign-up.</li>
+      <li>We do not sell your data or track you across other companies' apps or websites.</li>
     </ul>
 
     <h2>Third-Party Services</h2>
@@ -78,8 +105,9 @@
     <ul>
       <li><strong>Google AdMob</strong> — Used to display advertisements to free users. AdMob may collect anonymised device and usage data to serve relevant ads. See <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.</li>
       <li><strong>CoinGecko</strong> — Provides cryptocurrency market prices. Only your requested coin symbols are sent; no personal data is shared.</li>
-      <li><strong>Amazon Web Services</strong> (Sydney, ap-southeast-2) — Hosts our backend for market data, AI signals, and news aggregation. No personal data is transmitted to or stored on these servers.</li>
-      <li><strong>Anthropic (via AWS Bedrock)</strong> — Powers the AI market analysis feature. Requests contain only public price and volume data — no personal information.</li>
+      <li><strong>Google Firebase</strong> — Cloud Messaging delivers notifications; Analytics measures feature usage. See <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.</li>
+      <li><strong>Amazon Web Services</strong> (Sydney, ap-southeast-2) — Hosts our backend: market data, AI signals, news, notification settings and AI usage counts.</li>
+      <li><strong>Anthropic Claude (via Amazon Bedrock)</strong> — Powers AI signals, Ask Lunar AI and the Portfolio Review. Requests contain market data plus, for chat and reviews, what you send as described above.</li>
     </ul>
 
     <h2>Children's Privacy</h2>
